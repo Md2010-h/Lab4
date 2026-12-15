@@ -67,7 +67,7 @@ Scanner input = new Scanner(System.in);
             Triangle t1 = new Triangle(55,6);
             System.out.println("Triangle object 1");
             System.out.println("The area of triangle: "+ t1.calculateArea());
-            System.out.println("The Circumference of triangle: " + r1.calculateCircumference());
+            System.out.println("The Circumference of triangle: " + t1.calculateCircumference());
 
 
 

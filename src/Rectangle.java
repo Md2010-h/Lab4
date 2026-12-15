@@ -15,7 +15,7 @@ public class Rectangle extends Shape{
         this.width = width;
     }
 
-    publicv double getHeight() {
+    public double getHeight() {
         return height;
     }
 
